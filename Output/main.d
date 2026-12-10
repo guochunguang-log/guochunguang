@@ -1,4 +1,5 @@
 ..\..\output\main.o: ..\..\User\main.c
+..\..\output\main.o: ..\..\User\k2_sos_v3.c
 ..\..\output\main.o: ..\..\Libraries\CMSIS\stm32f10x.h
 ..\..\output\main.o: ..\..\Libraries\CMSIS\core_cm3.h
 ..\..\output\main.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
